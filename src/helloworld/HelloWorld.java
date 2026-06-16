@@ -17,8 +17,10 @@ public class HelloWorld {
        if (1==1){
        System.out.println("Um é igual a um");
        }
-       
+       else{
+           System.out.println("1 não é igual a 1");
        
     }
     }
+}
 
